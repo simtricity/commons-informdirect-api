@@ -3,6 +3,12 @@
 All notable changes to `@simtricity-commons/informdirect-api`. Format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow SemVer.
 
+## [0.1.4] - 2026-12-13
+
+### Changed
+- README: the package is provided as-is, with no support; the release rule names the maintainer.
+- A boundary test joins the offline suite (`deno task test`). No change to the library or its API.
+
 ## [0.1.3] - 2026-09-03
 
 ### Added

@@ -4,8 +4,11 @@ A typed Deno client library and CLI for the
 [Inform Direct](https://www.informdirect.co.uk/) Integration API — the UK
 company secretarial platform.
 
-> Unofficial. Not affiliated with or endorsed by Inform Direct. © Simtricity
-> Limited, MIT.
+> Unofficial. Not affiliated with or endorsed by Inform Direct.
+> © Simtricity Limited, MIT.
+>
+> Provided as-is under the MIT licence. There is no support, and issues and pull requests
+> may go unanswered.
 >
 > Previously published as `@simtricity/informdirect-api` (0.1.0). That package
 > is archived; use this scope.
