@@ -15,8 +15,8 @@
     ]
   },
   "tasks": {
-    "check": "deno check mod.ts cli/mod.ts tests/sandbox-test.ts tests/live-test.ts tests/unit-test.ts examples/read-only.ts examples/raw-fetch.ts",
-    "test": "deno test tests/unit-test.ts",
+    "check": "deno check mod.ts cli/mod.ts tests/sandbox-test.ts tests/live-test.ts tests/unit-test.ts tests/boundary-test.ts examples/read-only.ts examples/raw-fetch.ts",
+    "test": "deno test --allow-read --allow-env=COMMONS_DENYLIST tests/boundary-test.ts tests/unit-test.ts",
     "test:live": "deno test --allow-net --allow-env --allow-read tests/live-test.ts",
     "test:sandbox": "deno test --allow-net --allow-env --allow-read tests/sandbox-test.ts",
     "cli": "deno run --allow-net --allow-env --allow-read cli/mod.ts",
@@ -27,6 +27,7 @@
     "@std/dotenv": "jsr:@std/dotenv@^0.225.8",
     "@std/dotenv/load": "jsr:@std/dotenv@^0.225.8/load",
     "@std/cli": "jsr:@std/cli@^1.0.32",
-    "@std/cli/parse-args": "jsr:@std/cli@^1.0.32/parse-args"
+    "@std/cli/parse-args": "jsr:@std/cli@^1.0.32/parse-args",
+    "@std/path": "jsr:@std/path@^1.1.4"
   }
 }
